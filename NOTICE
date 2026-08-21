@@ -1,0 +1,16 @@
+MAGI-2 MLX
+Copyright 2026 MAGI-2 MLX contributors
+
+This project is an independent MLX / Apple Silicon implementation and research
+port built for compatibility with SandAI MAGI-2 Preview.
+
+MAGI-2 Preview:
+  Copyright 2025-2026 SandAI
+  https://github.com/SandAI-org/MAGI-2-preview
+  Licensed under the Apache License, Version 2.0.
+
+Portions of the implementation and scheduler/model behavior were derived from,
+adapted from, or validated against the upstream MAGI-2 Preview implementation.
+Modified files and MLX-specific implementations differ from the upstream work.
+
+No SandAI model weights are redistributed by this repository.

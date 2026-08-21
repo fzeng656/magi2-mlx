@@ -1,0 +1,10 @@
+[project]
+name = "magi2-mlx"
+version = "0.1.0"
+description = "Experimental MAGI-2 Preview MLX / Apple Silicon implementation and conversion tooling"
+requires-python = ">=3.10"
+dependencies = ["mlx>=0.26.0", "numpy", "safetensors", "pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: bounded official-checkpoint HTTP Range test"]
